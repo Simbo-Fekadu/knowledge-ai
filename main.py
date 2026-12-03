@@ -30,3 +30,22 @@ def chat(request: ChatRequest):
         response=f"You asked: {request.prompt}",
         model="mock-model"
     )
+
+
+# Assignment
+
+class analyseRequest(BaseModel):
+    text: str = Field(min_length=1, max_length=2000)
+
+class analyzeResponse(BaseModel):
+    word_count: int
+    character_count: int
+    uppercase: str
+
+@app.post("/analyze",response_model=analyzeResponse)
+def analyze(request: analyseRequest):
+    return analyzeResponse(
+        word_count=len(request.text.split()),
+        character_count=len(request.text),
+        uppercase=request.text.upper()
+    )

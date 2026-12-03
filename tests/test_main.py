@@ -1,7 +1,9 @@
+
 from fastapi.testclient import TestClient
 from main import app
 
-client=TestClient(app)
+client = TestClient(app)
+
 
 def test_health():
     response = client.get("/health")
@@ -16,20 +18,21 @@ def test_chat():
         json={"prompt": "What is AI?"}
     )
 
-    assert response.status_code ==200
+    assert response.status_code == 200
     assert response.json()["model"] == "mock-model"
     assert response.json()["response"] == "You asked: What is AI?"
+
 
 def test_empty_prompt():
     response = client.post(
         "/chat",
-        json= {"prompt": ""}
+        json={"prompt": ""}
     )
 
     assert response.status_code == 422
 
 
 def test_missing_prompt():
-    response = client.post("/chat",json={})
+    response = client.post("/chat", json={})
 
     assert response.status_code == 422
