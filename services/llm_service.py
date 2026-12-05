@@ -29,7 +29,8 @@ class LLMService:
                     "content":(
                          "You are a helpful assistant. "
                          "Give clear and concise answers. "
-                         "Acknowledge uncertainty when appropriate."
+                        #  "Acknowledge uncertainty when appropriate."
+                         "Classify this customer review as positive, negative or neutral. Return only the label."
                     )
                 },
                 {
