@@ -6,7 +6,7 @@ from fastapi.testclient import TestClient
 from main import app
 from schemas import ChatResponse
 
-
+from exceptions import LLMUnavailableError
 client = TestClient(app)
 
 
@@ -74,7 +74,7 @@ def test_model_unavailable():
         new_callable=AsyncMock
     ) as mock_generate:
 
-        mock_generate.side_effect = ConnectionError()
+        mock_generate.side_effect = LLMUnavailableError()
 
         response = client.post(
             "/chat",
