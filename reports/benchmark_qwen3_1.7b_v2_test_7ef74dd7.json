@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "model": "qwen3:1.7b",
+    "prompt_version": "v2",
+    "dataset": "test.json",
+    "dataset_sha256": "85f0feb1ce27b9ce73c0c0a262213df56c36fd21e40cb1da98bbfb4e0c68bd62",
+    "samples": 5,
+    "valid_response_rate": 1.0,
+    "document_accuracy": 0.8,
+    "mean_precision": 0.975,
+    "mean_recall": 0.975,
+    "mean_f1": 0.975,
+    "mean_latency": 7.5438,
+    "p50_latency": 7.672,
+    "p95_latency": 8.966
+  },
+  "results": [
+    {
+      "id": 101,
+      "expected": {
+        "invoice_number": "X-101",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-08",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 15,
+            "unit_price": "45.50"
+          }
+        ],
+        "reported_total": "682.50"
+      },
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "X-101",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-08",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 15,
+            "unit_price": "45.5"
+          }
+        ],
+        "reported_total": "682.50"
+      },
+      "totals_match": true,
+      "warnings": [],
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 8.196
+    },
+    {
+      "id": 102,
+      "expected": {
+        "invoice_number": "X-102",
+        "supplier": null,
+        "invoice_date": null,
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C",
+            "quantity": 10,
+            "unit_price": "100"
+          }
+        ],
+        "reported_total": "1000"
+      },
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "X-102",
+        "supplier": null,
+        "invoice_date": null,
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C",
+            "quantity": 10,
+            "unit_price": "100"
+          }
+        ],
+        "reported_total": "1000"
+      },
+      "totals_match": true,
+      "warnings": [
+        "Missing field: supplier",
+        "Missing field: invoice_date"
+      ],
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 6.252
+    },
+    {
+      "id": 103,
+      "expected": {
+        "invoice_number": "X-103",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-09",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc",
+            "quantity": 5,
+            "unit_price": "20"
+          }
+        ],
+        "reported_total": "150"
+      },
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "X-103",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-09",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc",
+            "quantity": 5,
+            "unit_price": "20"
+          }
+        ],
+        "reported_total": "150"
+      },
+      "totals_match": false,
+      "warnings": [
+        "Reported total does not match calculated total"
+      ],
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 6.633
+    },
+    {
+      "id": 104,
+      "expected": {
+        "invoice_number": "X-104",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-10",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C",
+            "quantity": 2,
+            "unit_price": "100"
+          },
+          {
+            "name": "Zinc",
+            "quantity": 3,
+            "unit_price": "50"
+          }
+        ],
+        "reported_total": "350"
+      },
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "X-104",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-10",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C",
+            "quantity": 2,
+            "unit_price": "100"
+          },
+          {
+            "name": "Zinc",
+            "quantity": 3,
+            "unit_price": "50"
+          }
+        ],
+        "reported_total": "350"
+      },
+      "totals_match": true,
+      "warnings": [],
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 8.966
+    },
+    {
+      "id": 105,
+      "expected": {
+        "invoice_number": "X-105",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-11",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc",
+            "quantity": 8,
+            "unit_price": "25"
+          }
+        ],
+        "reported_total": "200"
+      },
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "X-105",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-11",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc",
+            "quantity": 999,
+            "unit_price": "25"
+          }
+        ],
+        "reported_total": "200"
+      },
+      "totals_match": false,
+      "warnings": [
+        "Reported total does not match calculated total"
+      ],
+      "tp": 7,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1": 0.875,
+      "exact_match": false,
+      "latency": 7.672
+    }
+  ],
+  "timestamp": "2026-12-14T11:27:24.047703+00:00"
+}
