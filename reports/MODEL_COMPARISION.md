@@ -71,3 +71,6 @@ Discuss synthetic dataset size, supported languages, invoice formats, taxes, dis
 ## 11. Conclusion and Next Steps
 
 Summarize the experiment, findings and recommended future improvements.
+
+
+![alt text](image.png)
