@@ -1,0 +1,814 @@
+{
+  "summary": {
+    "model": "qwen3:0.6b",
+    "samples": 20,
+    "valid_response_rate": 1.0,
+    "document_accuracy": 1.0,
+    "mean_precision": 1.0,
+    "mean_recall": 1.0,
+    "mean_f1": 1.0,
+    "mean_latency": 4.0395
+  },
+  "results": [
+    {
+      "id": 1,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-001",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-01",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 5,
+            "unit_price": "60"
+          }
+        ],
+        "reported_total": "300"
+      },
+      "expected": {
+        "invoice_number": "INV-001",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-01",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 5,
+            "unit_price": "60"
+          }
+        ],
+        "reported_total": "300"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.098
+    },
+    {
+      "id": 2,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-002",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-02",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 10,
+            "unit_price": "70"
+          }
+        ],
+        "reported_total": "700"
+      },
+      "expected": {
+        "invoice_number": "INV-002",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-02",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 10,
+            "unit_price": "70"
+          }
+        ],
+        "reported_total": "700"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.149
+    },
+    {
+      "id": 3,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-003",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-03",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 15,
+            "unit_price": "80"
+          }
+        ],
+        "reported_total": "1200"
+      },
+      "expected": {
+        "invoice_number": "INV-003",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-03",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 15,
+            "unit_price": "80"
+          }
+        ],
+        "reported_total": "1200"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.178
+    },
+    {
+      "id": 4,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-004",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-04",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 20,
+            "unit_price": "90"
+          }
+        ],
+        "reported_total": "1800"
+      },
+      "expected": {
+        "invoice_number": "INV-004",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-04",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 20,
+            "unit_price": "90"
+          }
+        ],
+        "reported_total": "1800"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 2.957
+    },
+    {
+      "id": 5,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-005",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-05",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 25,
+            "unit_price": "100"
+          }
+        ],
+        "reported_total": "2500"
+      },
+      "expected": {
+        "invoice_number": "INV-005",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-05",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 25,
+            "unit_price": "100"
+          }
+        ],
+        "reported_total": "2500"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.279
+    },
+    {
+      "id": 6,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-006",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-06",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 30,
+            "unit_price": "110"
+          }
+        ],
+        "reported_total": "3300"
+      },
+      "expected": {
+        "invoice_number": "INV-006",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-06",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 30,
+            "unit_price": "110"
+          }
+        ],
+        "reported_total": "3300"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.119
+    },
+    {
+      "id": 7,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-007",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-07",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 35,
+            "unit_price": "120"
+          }
+        ],
+        "reported_total": "4200"
+      },
+      "expected": {
+        "invoice_number": "INV-007",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-07",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 35,
+            "unit_price": "120"
+          }
+        ],
+        "reported_total": "4200"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.827
+    },
+    {
+      "id": 8,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-008",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-08",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 40,
+            "unit_price": "130"
+          }
+        ],
+        "reported_total": "5200"
+      },
+      "expected": {
+        "invoice_number": "INV-008",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-08",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 40,
+            "unit_price": "130"
+          }
+        ],
+        "reported_total": "5200"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.897
+    },
+    {
+      "id": 9,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-009",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-09",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 45,
+            "unit_price": "140"
+          }
+        ],
+        "reported_total": "6300"
+      },
+      "expected": {
+        "invoice_number": "INV-009",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-09",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 45,
+            "unit_price": "140"
+          }
+        ],
+        "reported_total": "6300"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.607
+    },
+    {
+      "id": 10,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-010",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-10",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 50,
+            "unit_price": "150"
+          }
+        ],
+        "reported_total": "7500"
+      },
+      "expected": {
+        "invoice_number": "INV-010",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-10",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 50,
+            "unit_price": "150"
+          }
+        ],
+        "reported_total": "7500"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 5.949
+    },
+    {
+      "id": 11,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-011",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-11",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 55,
+            "unit_price": "160"
+          }
+        ],
+        "reported_total": "8800"
+      },
+      "expected": {
+        "invoice_number": "INV-011",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-11",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 55,
+            "unit_price": "160"
+          }
+        ],
+        "reported_total": "8800"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 5.425
+    },
+    {
+      "id": 12,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-012",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-12",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 60,
+            "unit_price": "170"
+          }
+        ],
+        "reported_total": "10200"
+      },
+      "expected": {
+        "invoice_number": "INV-012",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-12",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 60,
+            "unit_price": "170"
+          }
+        ],
+        "reported_total": "10200"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.99
+    },
+    {
+      "id": 13,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-013",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-13",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 65,
+            "unit_price": "180"
+          }
+        ],
+        "reported_total": "11700"
+      },
+      "expected": {
+        "invoice_number": "INV-013",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-13",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 65,
+            "unit_price": "180"
+          }
+        ],
+        "reported_total": "11700"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.461
+    },
+    {
+      "id": 14,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-014",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-14",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 70,
+            "unit_price": "190"
+          }
+        ],
+        "reported_total": "13300"
+      },
+      "expected": {
+        "invoice_number": "INV-014",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-14",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 70,
+            "unit_price": "190"
+          }
+        ],
+        "reported_total": "13300"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.798
+    },
+    {
+      "id": 15,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-015",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-15",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 75,
+            "unit_price": "200"
+          }
+        ],
+        "reported_total": "15000"
+      },
+      "expected": {
+        "invoice_number": "INV-015",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-15",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 75,
+            "unit_price": "200"
+          }
+        ],
+        "reported_total": "15000"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 4.151
+    },
+    {
+      "id": 16,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-016",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-16",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 80,
+            "unit_price": "210"
+          }
+        ],
+        "reported_total": "16800"
+      },
+      "expected": {
+        "invoice_number": "INV-016",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-16",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Vitamin C 1000mg",
+            "quantity": 80,
+            "unit_price": "210"
+          }
+        ],
+        "reported_total": "16800"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.805
+    },
+    {
+      "id": 17,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-017",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-17",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 85,
+            "unit_price": "220"
+          }
+        ],
+        "reported_total": "18700"
+      },
+      "expected": {
+        "invoice_number": "INV-017",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-17",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Paracetamol 500mg",
+            "quantity": 85,
+            "unit_price": "220"
+          }
+        ],
+        "reported_total": "18700"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.787
+    },
+    {
+      "id": 18,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-018",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-18",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 90,
+            "unit_price": "230"
+          }
+        ],
+        "reported_total": "20700"
+      },
+      "expected": {
+        "invoice_number": "INV-018",
+        "supplier": "Central Medical Trading",
+        "invoice_date": "2026-12-18",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Amoxicillin 500mg",
+            "quantity": 90,
+            "unit_price": "230"
+          }
+        ],
+        "reported_total": "20700"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.709
+    },
+    {
+      "id": 19,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-019",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-19",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 95,
+            "unit_price": "240"
+          }
+        ],
+        "reported_total": "22800"
+      },
+      "expected": {
+        "invoice_number": "INV-019",
+        "supplier": "ABC Pharma",
+        "invoice_date": "2026-12-19",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Zinc 20mg",
+            "quantity": 95,
+            "unit_price": "240"
+          }
+        ],
+        "reported_total": "22800"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.933
+    },
+    {
+      "id": 20,
+      "valid_response": true,
+      "prediction": {
+        "invoice_number": "INV-020",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-20",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 100,
+            "unit_price": "250"
+          }
+        ],
+        "reported_total": "25000"
+      },
+      "expected": {
+        "invoice_number": "INV-020",
+        "supplier": "MedLink Supplies",
+        "invoice_date": "2026-12-20",
+        "currency": "ETB",
+        "items": [
+          {
+            "name": "Oral Rehydration Salts",
+            "quantity": 100,
+            "unit_price": "250"
+          }
+        ],
+        "reported_total": "25000"
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": true,
+      "latency": 3.671
+    }
+  ]
+}

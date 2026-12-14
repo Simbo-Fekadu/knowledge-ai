@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "text": "Invoice: INV-001\nSupplier: ABC Pharma\nDate: 2026-12-01\nCurrency: ETB\nVitamin C 1000mg | Quantity 5 | Price 60\nTotal: 300",
+    "expected": {
+      "invoice_number": "INV-001",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-01",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Vitamin C 1000mg",
+          "quantity": 5,
+          "unit_price": "60"
+        }
+      ],
+      "reported_total": "300"
+    }
+  },
+  {
+    "id": 2,
+    "text": "MedLink Supplies issued invoice INV-002on 2026-12-02. Purchased 10 units of Paracetamol 500mg at 70 ETB per unit. Grand total: 700 ETB.",
+    "expected": {
+      "invoice_number": "INV-002",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-02",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Paracetamol 500mg",
+          "quantity": 10,
+          "unit_price": "70"
+        }
+      ],
+      "reported_total": "700"
+    }
+  },
+  {
+    "id": 3,
+    "text": "Invoice: INV-003\nSupplier: Central Medical Trading\nDate: 2026-12-03\nCurrency: ETB\nAmoxicillin 500mg | Quantity 15 | Price 80\nTotal: 1200",
+    "expected": {
+      "invoice_number": "INV-003",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-03",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Amoxicillin 500mg",
+          "quantity": 15,
+          "unit_price": "80"
+        }
+      ],
+      "reported_total": "1200"
+    }
+  },
+  {
+    "id": 4,
+    "text": "ABC Pharma issued invoice INV-004on 2026-12-04. Purchased 20 units of Zinc 20mg at 90 ETB per unit. Grand total: 1800 ETB.",
+    "expected": {
+      "invoice_number": "INV-004",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-04",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Zinc 20mg",
+          "quantity": 20,
+          "unit_price": "90"
+        }
+      ],
+      "reported_total": "1800"
+    }
+  },
+  {
+    "id": 5,
+    "text": "Invoice: INV-005\nSupplier: MedLink Supplies\nDate: 2026-12-05\nCurrency: ETB\nOral Rehydration Salts | Quantity 25 | Price 100\nTotal: 2500",
+    "expected": {
+      "invoice_number": "INV-005",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-05",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Oral Rehydration Salts",
+          "quantity": 25,
+          "unit_price": "100"
+        }
+      ],
+      "reported_total": "2500"
+    }
+  },
+  {
+    "id": 6,
+    "text": "Central Medical Trading issued invoice INV-006on 2026-12-06. Purchased 30 units of Vitamin C 1000mg at 110 ETB per unit. Grand total: 3300 ETB.",
+    "expected": {
+      "invoice_number": "INV-006",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-06",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Vitamin C 1000mg",
+          "quantity": 30,
+          "unit_price": "110"
+        }
+      ],
+      "reported_total": "3300"
+    }
+  },
+  {
+    "id": 7,
+    "text": "Invoice: INV-007\nSupplier: ABC Pharma\nDate: 2026-12-07\nCurrency: ETB\nParacetamol 500mg | Quantity 35 | Price 120\nTotal: 4200",
+    "expected": {
+      "invoice_number": "INV-007",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-07",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Paracetamol 500mg",
+          "quantity": 35,
+          "unit_price": "120"
+        }
+      ],
+      "reported_total": "4200"
+    }
+  },
+  {
+    "id": 8,
+    "text": "MedLink Supplies issued invoice INV-008on 2026-12-08. Purchased 40 units of Amoxicillin 500mg at 130 ETB per unit. Grand total: 5200 ETB.",
+    "expected": {
+      "invoice_number": "INV-008",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-08",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Amoxicillin 500mg",
+          "quantity": 40,
+          "unit_price": "130"
+        }
+      ],
+      "reported_total": "5200"
+    }
+  },
+  {
+    "id": 9,
+    "text": "Invoice: INV-009\nSupplier: Central Medical Trading\nDate: 2026-12-09\nCurrency: ETB\nZinc 20mg | Quantity 45 | Price 140\nTotal: 6300",
+    "expected": {
+      "invoice_number": "INV-009",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-09",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Zinc 20mg",
+          "quantity": 45,
+          "unit_price": "140"
+        }
+      ],
+      "reported_total": "6300"
+    }
+  },
+  {
+    "id": 10,
+    "text": "ABC Pharma issued invoice INV-010on 2026-12-10. Purchased 50 units of Oral Rehydration Salts at 150 ETB per unit. Grand total: 7500 ETB.",
+    "expected": {
+      "invoice_number": "INV-010",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-10",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Oral Rehydration Salts",
+          "quantity": 50,
+          "unit_price": "150"
+        }
+      ],
+      "reported_total": "7500"
+    }
+  },
+  {
+    "id": 11,
+    "text": "Invoice: INV-011\nSupplier: MedLink Supplies\nDate: 2026-12-11\nCurrency: ETB\nVitamin C 1000mg | Quantity 55 | Price 160\nTotal: 8800",
+    "expected": {
+      "invoice_number": "INV-011",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-11",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Vitamin C 1000mg",
+          "quantity": 55,
+          "unit_price": "160"
+        }
+      ],
+      "reported_total": "8800"
+    }
+  },
+  {
+    "id": 12,
+    "text": "Central Medical Trading issued invoice INV-012on 2026-12-12. Purchased 60 units of Paracetamol 500mg at 170 ETB per unit. Grand total: 10200 ETB.",
+    "expected": {
+      "invoice_number": "INV-012",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-12",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Paracetamol 500mg",
+          "quantity": 60,
+          "unit_price": "170"
+        }
+      ],
+      "reported_total": "10200"
+    }
+  },
+  {
+    "id": 13,
+    "text": "Invoice: INV-013\nSupplier: ABC Pharma\nDate: 2026-12-13\nCurrency: ETB\nAmoxicillin 500mg | Quantity 65 | Price 180\nTotal: 11700",
+    "expected": {
+      "invoice_number": "INV-013",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-13",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Amoxicillin 500mg",
+          "quantity": 65,
+          "unit_price": "180"
+        }
+      ],
+      "reported_total": "11700"
+    }
+  },
+  {
+    "id": 14,
+    "text": "MedLink Supplies issued invoice INV-014on 2026-12-14. Purchased 70 units of Zinc 20mg at 190 ETB per unit. Grand total: 13300 ETB.",
+    "expected": {
+      "invoice_number": "INV-014",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-14",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Zinc 20mg",
+          "quantity": 70,
+          "unit_price": "190"
+        }
+      ],
+      "reported_total": "13300"
+    }
+  },
+  {
+    "id": 15,
+    "text": "Invoice: INV-015\nSupplier: Central Medical Trading\nDate: 2026-12-15\nCurrency: ETB\nOral Rehydration Salts | Quantity 75 | Price 200\nTotal: 15000",
+    "expected": {
+      "invoice_number": "INV-015",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-15",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Oral Rehydration Salts",
+          "quantity": 75,
+          "unit_price": "200"
+        }
+      ],
+      "reported_total": "15000"
+    }
+  },
+  {
+    "id": 16,
+    "text": "ABC Pharma issued invoice INV-016on 2026-12-16. Purchased 80 units of Vitamin C 1000mg at 210 ETB per unit. Grand total: 16800 ETB.",
+    "expected": {
+      "invoice_number": "INV-016",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-16",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Vitamin C 1000mg",
+          "quantity": 80,
+          "unit_price": "210"
+        }
+      ],
+      "reported_total": "16800"
+    }
+  },
+  {
+    "id": 17,
+    "text": "Invoice: INV-017\nSupplier: MedLink Supplies\nDate: 2026-12-17\nCurrency: ETB\nParacetamol 500mg | Quantity 85 | Price 220\nTotal: 18700",
+    "expected": {
+      "invoice_number": "INV-017",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-17",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Paracetamol 500mg",
+          "quantity": 85,
+          "unit_price": "220"
+        }
+      ],
+      "reported_total": "18700"
+    }
+  },
+  {
+    "id": 18,
+    "text": "Central Medical Trading issued invoice INV-018on 2026-12-18. Purchased 90 units of Amoxicillin 500mg at 230 ETB per unit. Grand total: 20700 ETB.",
+    "expected": {
+      "invoice_number": "INV-018",
+      "supplier": "Central Medical Trading",
+      "invoice_date": "2026-12-18",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Amoxicillin 500mg",
+          "quantity": 90,
+          "unit_price": "230"
+        }
+      ],
+      "reported_total": "20700"
+    }
+  },
+  {
+    "id": 19,
+    "text": "Invoice: INV-019\nSupplier: ABC Pharma\nDate: 2026-12-19\nCurrency: ETB\nZinc 20mg | Quantity 95 | Price 240\nTotal: 22800",
+    "expected": {
+      "invoice_number": "INV-019",
+      "supplier": "ABC Pharma",
+      "invoice_date": "2026-12-19",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Zinc 20mg",
+          "quantity": 95,
+          "unit_price": "240"
+        }
+      ],
+      "reported_total": "22800"
+    }
+  },
+  {
+    "id": 20,
+    "text": "MedLink Supplies issued invoice INV-020on 2026-12-20. Purchased 100 units of Oral Rehydration Salts at 250 ETB per unit. Grand total: 25000 ETB.",
+    "expected": {
+      "invoice_number": "INV-020",
+      "supplier": "MedLink Supplies",
+      "invoice_date": "2026-12-20",
+      "currency": "ETB",
+      "items": [
+        {
+          "name": "Oral Rehydration Salts",
+          "quantity": 100,
+          "unit_price": "250"
+        }
+      ],
+      "reported_total": "25000"
+    }
+  }
+]
