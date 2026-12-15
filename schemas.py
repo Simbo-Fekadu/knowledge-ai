@@ -61,3 +61,43 @@ class InvoiceResponse(BaseModel):
     warnings: list[str]
     model: str
     latency_seconds: float
+
+
+class DocumentPage(BaseModel):
+    page_number: int = Field(ge=1)
+    content: str
+    character_count: int = Field(ge=0)
+
+
+class ParsedDocument(BaseModel):
+    document_id: str
+    filename: str
+    file_type: str
+    content: str
+    character_count: int
+    word_count: int
+    file_size_bytes: int = Field(
+        default=0,
+        ge=0
+    )
+    page_count: int | None = None
+
+    pages: list[DocumentPage] = Field(
+        default_factory=list
+    )
+    parser: str = "unknown"
+
+    processing_seconds: float = Field(
+        default=0,
+        ge=0
+    )
+    warnings: list[str] = Field(
+        default_factory=list
+    )
+
+
+class InvoiceFileResponse(BaseModel):
+    document_id: str
+    filename: str
+    parsing_seconds: float
+    extraction: InvoiceResponse

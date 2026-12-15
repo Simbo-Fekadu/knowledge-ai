@@ -10,11 +10,14 @@ from pydantic import ValidationError
 from logging_config import configure_logging
 from exceptions import (LLMUnavailableError, LLMTimeoutError, LLMResponseError)
 from fastapi.responses import StreamingResponse
+from routers.documents import router as document_router
 
 app = FastAPI(
     title="KnowledgeAI",
     version = "0.2.0"
 )
+
+app.include_router(document_router)
 
 
 @app.exception_handler(LLMUnavailableError)

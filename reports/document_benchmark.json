@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "documents": 3,
+    "successful": 3,
+    "success_rate": 1.0,
+    "mean_latency": 10.516
+  },
+  "results": [
+    {
+      "filename": "invoice.docx",
+      "file_type": ".docx",
+      "parser": "docling",
+      "file_size_bytes": 36887,
+      "characters": 303,
+      "words": 44,
+      "pages": null,
+      "latency": 18.753,
+      "warnings": [],
+      "success": true
+    },
+    {
+      "filename": "invoice.pdf",
+      "file_type": ".pdf",
+      "parser": "docling",
+      "file_size_bytes": 1682,
+      "characters": 164,
+      "words": 27,
+      "pages": 1,
+      "latency": 12.792,
+      "warnings": [],
+      "success": true
+    },
+    {
+      "filename": "invoice.txt",
+      "file_type": ".txt",
+      "parser": "python-text",
+      "file_size_bytes": 160,
+      "characters": 160,
+      "words": 26,
+      "pages": null,
+      "latency": 0.003,
+      "warnings": [],
+      "success": true
+    }
+  ]
+}
